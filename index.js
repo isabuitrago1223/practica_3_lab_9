@@ -1,8 +1,11 @@
 console.log("=== Calculadora Iniciada ===");
 
-function multiplicar(a, b) {
-  return a * b;
+function dividir(a, b) {
+  if (b === 0) {
+    throw new Error("No se puede dividir entre cero");
+  }
+  return a / b;
 }
 
 // Pruebas
-console.log("Multiplicar 4 * 3 =", multiplicar(4, 3)); // 12
+console.log("Dividir 20 / 4 =", dividir(20, 4)); // 5
